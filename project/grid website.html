@@ -1,0 +1,251 @@
+<!--!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+  display: grid;
+  grid-template-areas:'welcome welcome welcome welcome welcome sidebar'
+                      'featured article featured article featured article featured article featured article another box'
+                      'card1 card1 card1 card2 card2 another box';
+  background-color: blue;
+  padding: 5px;
+  gap: 5px;
+}
+
+.container div {
+  background-color:bisque;
+  color:#000;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+.item1{
+    grid-area:Welcome;
+}
+.item2{
+    grid-area:sidebar;
+}
+.item3{
+    grid-area:featured article;
+}
+.item4{
+    grid-area:another box;
+}
+
+.item5{
+    grid-area:card 1;
+}
+.item6{
+    grid-area:card 2;
+}
+.item7{
+    grid-area:Another Box;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="item1">Welcome</div>
+  <div class="item2">Sidebar</div>
+  <div class="item3">Featured Article</div>  
+  <div class="item4">Another box</div>
+  <div class="item5">Card 1</div>
+  <div class="item6">Card 2</div>
+  <div class="item7">Another Box</div>
+
+</div>
+
+</body>
+</html>--> 
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body{
+    background:#6d7888;
+}
+
+header{
+    background:linear-gradient(90deg,#556985,#688abc);
+    color:white;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:16px;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+main{
+    padding:40px 60px;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+
+.content{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+     grid-column:1 / -1;
+}
+
+.box{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.box h2{
+    font-size:22px;
+}
+
+.box p{
+    color:#444;
+    line-height:1.5;
+}
+
+button{
+    width:120px;
+    padding:10px;
+    border:none;
+    background:#1e5fbf;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#174c99;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar a{
+    color:#1e5fbf;
+    text-decoration:none;
+    margin-bottom:10px;
+    display:block;
+}
+
+/* ===== FULL WIDTH ===== */
+.full{
+    grid-column:1 / -2;
+}
+
+
+/* ===== FOOTER ===== */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    main{
+        grid-template-columns: auto auto auto;
+    }
+    .content{
+        grid-template-columns:auto auto auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Website</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Welcome -->
+    <div class="box full">
+        <h2>Welcome</h2>
+        <p>This is a simple example of a website layout using CSS Grid.</p>
+        <button>Learn More</button>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="box sidebar">
+        <h2>Sidebar</h2>
+        <a href="#">Link 1</a>
+        <a href="#">Link 2</a>
+        <a href="#">Link 3</a>
+    </div>
+
+    <!-- Featured Article -->
+    <div class="box full">
+        <h2>Featured Article</h2>
+        <p>A short description of the featured article goes here.</p>
+        <button>Read More</button>
+    </div>
+
+    <!-- Another Box -->
+    <div class="box">
+        <h2>Another Box</h2>
+        <p>This is another example of a content box.</p>
+    </div>
+
+    <!-- Cards -->
+    <div class="content ">
+        <div class="box">
+            <h2>Card 1</h2>
+            <p>This is a content card example.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="box">
+            <h2>Card 2</h2>
+            <p>You can place any content here.</p>
+        </div>
+
+        <div class="box">
+            <h2>Another Box</h2>
+            <p>This is another example of a content box.</p>
+        </div>
+    </div>
+
+</main>
+
+<footer>
+    © 2025 My Website
+</footer>
+
+</body>
+</html>
